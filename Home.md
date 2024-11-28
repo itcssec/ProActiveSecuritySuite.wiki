@@ -28,6 +28,7 @@
             <li><a href="#automatic-ip-synchronization">Automatic IP Synchronization</a></li>
             <li><a href="#manual-synchronization">Manual Synchronization</a></li>
             <li><a href="#captured-traffic-data">Captured Traffic Data</a></li>
+            <li><a href="#advanced-rule-builder">Advanced Rule Builder</a></li>
             <li><a href="#rule-details-in-blocked-ips">Rule Details in Blocked IPs</a></li>
         </ul>
         <li><a href="#advanced-settings">Advanced Settings</a></li>
@@ -73,7 +74,9 @@
 <h3 id="premium-features">Premium Features</h3>
 
 <ul>
-    <li><strong>Advanced Rule Builder:</strong> Create custom security rules based on various criteria such as confidence score, whitelisted status, and more.</li>
+    <li><strong>Advanced Rule Builder:</strong> Create custom security rules based on various criteria such as confidence score, whitelisted status, abusive status, and more. Automate actions like blocking or challenging IPs based on these rules.</li>
+    <li><strong>Rule Priorities:</strong> Assign priorities to your rules to control the order of evaluation. Higher priority numbers are evaluated first, allowing critical rules to take precedence.</li>
+    <li><strong>Automatic Action Application:</strong> The plugin automatically applies actions to IPs that match your defined rules immediately after capturing traffic data.</li>
     <li><strong>Rule Details in Blocked IPs:</strong> View detailed information about which rules caused IPs to be blocked, including criteria and actions taken.</li>
     <li><strong>Captured Traffic Data:</strong> Log and analyze incoming traffic for enhanced security insights.</li>
     <li><strong>Exclude User Roles:</strong> Exclude specific WordPress user roles from traffic logging.</li>
@@ -172,6 +175,25 @@
     Access detailed logs under the <em>Captured Traffic Data</em> tab. Analyze user agents, request methods, and more. Exclude specific user roles from logging in the settings.
 </p>
 
+<h3 id="advanced-rule-builder">Advanced Rule Builder (Premium)</h3>
+
+<p>
+    The plugin features a powerful <strong>Rule Builder</strong> that allows you to create custom security rules based on various criteria. You can define rules using conditions such as:
+</p>
+
+<ul>
+    <li><strong>Confidence Score:</strong> Set thresholds using operators like greater than, less than, equal to, etc.</li>
+    <li><strong>Is Whitelisted:</strong> Check if an IP is marked as whitelisted in AbuseIPDB.</li>
+    <li><strong>Is Abusive:</strong> Determine if an IP is associated with abusive behavior.</li>
+    <li><strong>Custom Criteria:</strong> Add other criteria based on the data captured.</li>
+</ul>
+
+<p>
+    Each rule can be assigned an <strong>Action</strong> (e.g., Block, Managed Challenge) that will be applied to IPs matching the rule. You can also assign a <strong>Priority</strong> to control the order in which rules are evaluated.
+</p>
+
+<img width="1243" alt="Rule Builder Screenshot" src="https://github.com/itcssec/Wordfence2Cloudflare/wiki/images/rule-builder.png">
+
 <h3 id="rule-details-in-blocked-ips">Rule Details in Blocked IPs (Premium)</h3>
 
 <p>
@@ -197,6 +219,7 @@
     <li><strong>Block Mode:</strong> Select the action for Cloudflare to take (e.g., Block, Challenge).</li>
     <li><strong>Cron Interval:</strong> Set how frequently the plugin checks for new blocked IPs.</li>
     <li><strong>Rule Priorities:</strong> Assign priorities to your rules to control the order of evaluation. Higher priority numbers are evaluated first.</li>
+    <li><strong>User Role Exclusions:</strong> Exclude specific WordPress user roles from traffic logging and rule evaluation.</li>
 </ul>
 
 <h2 id="faq">Frequently Asked Questions</h2>
@@ -236,6 +259,12 @@
 
 <p>
     Yes, with the new <strong>Rule Details in Blocked IPs</strong> feature, you can view the exact rule criteria and action that caused an IP to be blocked. This information is displayed in the Blocked IPs tab under the Rule Details column.
+</p>
+
+<h3>How does the automatic action application work?</h3>
+
+<p>
+    When traffic data is captured, the plugin immediately evaluates it against your defined rules. If a rule matches, the specified action is applied to the IP address without any manual intervention.
 </p>
 
 <h2 id="support">Support and Contribution</h2>

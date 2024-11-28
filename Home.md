@@ -169,8 +169,6 @@
     Navigate to <em>Settings &gt; WTC Settings</em> and click the <strong>Run Process</strong> button to trigger synchronization immediately.
 </p>
 
-<img width="1243" alt="Manual Synchronization Screenshot" src="https://github.com/itcssec/Wordfence2Cloudflare/wiki/images/manual-synchronization.png">
-
 <h3 id="captured-traffic-data">Captured Traffic Data (Premium)</h3>
 
 <p>

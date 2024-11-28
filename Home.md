@@ -1,4 +1,3 @@
-
 <body>
 
 <h1>Welcome to the <em>Wordfence to Cloudflare</em> Plugin Wiki</h1>
@@ -29,6 +28,7 @@
             <li><a href="#automatic-ip-synchronization">Automatic IP Synchronization</a></li>
             <li><a href="#manual-synchronization">Manual Synchronization</a></li>
             <li><a href="#captured-traffic-data">Captured Traffic Data</a></li>
+            <li><a href="#rule-details-in-blocked-ips">Rule Details in Blocked IPs</a></li>
         </ul>
         <li><a href="#advanced-settings">Advanced Settings</a></li>
         <li><a href="#faq">Frequently Asked Questions</a></li>
@@ -73,6 +73,8 @@
 <h3 id="premium-features">Premium Features</h3>
 
 <ul>
+    <li><strong>Advanced Rule Builder:</strong> Create custom security rules based on various criteria such as confidence score, whitelisted status, and more.</li>
+    <li><strong>Rule Details in Blocked IPs:</strong> View detailed information about which rules caused IPs to be blocked, including criteria and actions taken.</li>
     <li><strong>Captured Traffic Data:</strong> Log and analyze incoming traffic for enhanced security insights.</li>
     <li><strong>Exclude User Roles:</strong> Exclude specific WordPress user roles from traffic logging.</li>
     <li><strong>WhatIsMyBrowser.com API Integration:</strong> Advanced user agent analysis and detection capabilities.</li>
@@ -114,9 +116,7 @@
     </li>
 </ol>
 
-
-<img width="1245" alt="Screenshot 2024-11-27 at 21 01 57" src="https://github.com/user-attachments/assets/3bc8f71b-00b7-402c-8a5a-022b72958517">
-
+<img width="1245" alt="Cloudflare Settings Screenshot" src="https://github.com/itcssec/Wordfence2Cloudflare/wiki/images/cloudflare-settings.png">
 
 <h3 id="wordfence-settings">Wordfence Settings</h3>
 
@@ -136,8 +136,7 @@
     </li>
 </ol>
 
-<img width="1242" alt="Screenshot 2024-11-27 at 21 05 09" src="https://github.com/user-attachments/assets/689a8d0e-e87b-44af-9e57-79cf111d0724">
-
+<img width="1242" alt="AbuseIPDB Integration Screenshot" src="https://github.com/itcssec/Wordfence2Cloudflare/wiki/images/abuseipdb-integration.png">
 
 <h3 id="whatismybrowsercom-integration">WhatIsMyBrowser.com Integration (Premium)</h3>
 
@@ -165,13 +164,30 @@
     Navigate to <em>Settings &gt; WTC Settings</em> and click the <strong>Run Process</strong> button to trigger synchronization immediately.
 </p>
 
-<img width="1243" alt="Screenshot 2024-11-27 at 21 05 54" src="https://github.com/user-attachments/assets/336d255d-b8a6-4e2d-a95e-c5a9436f664f">
+<img width="1243" alt="Manual Synchronization Screenshot" src="https://github.com/itcssec/Wordfence2Cloudflare/wiki/images/manual-synchronization.png">
 
 <h3 id="captured-traffic-data">Captured Traffic Data (Premium)</h3>
 
 <p>
     Access detailed logs under the <em>Captured Traffic Data</em> tab. Analyze user agents, request methods, and more. Exclude specific user roles from logging in the settings.
 </p>
+
+<h3 id="rule-details-in-blocked-ips">Rule Details in Blocked IPs (Premium)</h3>
+
+<p>
+    The <strong>Blocked IPs</strong> tab now includes a <em>Rule Details</em> column that displays comprehensive information about the rules that caused IPs to be blocked. This includes:
+</p>
+
+<ul>
+    <li><strong>Criteria:</strong> The specific conditions that were met, such as confidence score thresholds, whitelisted status, and more.</li>
+    <li><strong>Action:</strong> The action taken by the rule (e.g., Block, Managed Challenge).</li>
+</ul>
+
+<p>
+    This enhancement allows administrators to easily identify which rules are triggering blocks and understand the reasons behind each IP being blocked. It provides greater transparency and aids in fine-tuning security settings.
+</p>
+
+<img width="1243" alt="Blocked IPs with Rule Details Screenshot" src="https://github.com/itcssec/Wordfence2Cloudflare/wiki/images/blocked-ips-rule-details.png">
 
 <h2 id="advanced-settings">Advanced Settings</h2>
 
@@ -180,6 +196,7 @@
     <li><strong>Block Scope:</strong> Choose between domain-specific or account-wide blocking.</li>
     <li><strong>Block Mode:</strong> Select the action for Cloudflare to take (e.g., Block, Challenge).</li>
     <li><strong>Cron Interval:</strong> Set how frequently the plugin checks for new blocked IPs.</li>
+    <li><strong>Rule Priorities:</strong> Assign priorities to your rules to control the order of evaluation. Higher priority numbers are evaluated first.</li>
 </ul>
 
 <h2 id="faq">Frequently Asked Questions</h2>
@@ -209,6 +226,18 @@
     All API keys are securely stored using WordPress's options API and are never exposed in plain text.
 </p>
 
+<h3>How do rule priorities work?</h3>
+
+<p>
+    Rule priorities determine the order in which your rules are evaluated. Rules with higher priority numbers are evaluated first. If traffic data matches a rule, the corresponding action is applied, and no further rules are evaluated for that IP address.
+</p>
+
+<h3>Can I see which rule blocked an IP?</h3>
+
+<p>
+    Yes, with the new <strong>Rule Details in Blocked IPs</strong> feature, you can view the exact rule criteria and action that caused an IP to be blocked. This information is displayed in the Blocked IPs tab under the Rule Details column.
+</p>
+
 <h2 id="support">Support and Contribution</h2>
 
 <p>
@@ -228,4 +257,3 @@
 </p>
 
 </body>
-</html>

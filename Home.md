@@ -119,7 +119,8 @@
     </li>
 </ol>
 
-<img width="1245" alt="Cloudflare Settings Screenshot" src="https://github.com/itcssec/Wordfence2Cloudflare/wiki/images/cloudflare-settings.png">
+<img width="1245" alt="390536737-3bc8f71b-00b7-402c-8a5a-022b72958517" src="https://github.com/user-attachments/assets/2b70c58b-6889-44b6-8f72-377f415b12a2">
+
 
 <h3 id="wordfence-settings">Wordfence Settings</h3>
 
@@ -139,7 +140,8 @@
     </li>
 </ol>
 
-<img width="1242" alt="AbuseIPDB Integration Screenshot" src="https://github.com/itcssec/Wordfence2Cloudflare/wiki/images/abuseipdb-integration.png">
+<img width="1242" alt="390537531-689a8d0e-e87b-44af-9e57-79cf111d0724" src="https://github.com/user-attachments/assets/124d8ae7-91ba-4493-afb3-30e19a369a0b">
+
 
 <h3 id="whatismybrowsercom-integration">WhatIsMyBrowser.com Integration (Premium)</h3>
 
@@ -192,7 +194,8 @@
     Each rule can be assigned an <strong>Action</strong> (e.g., Block, Managed Challenge) that will be applied to IPs matching the rule. You can also assign a <strong>Priority</strong> to control the order in which rules are evaluated.
 </p>
 
-<img width="1243" alt="Rule Builder Screenshot" src="https://github.com/itcssec/Wordfence2Cloudflare/wiki/images/rule-builder.png">
+<img width="1240" alt="Screenshot 2024-11-28 at 17 58 01" src="https://github.com/user-attachments/assets/7c3c405b-7a5f-4e86-ad35-f0128c288fcf">
+
 
 <h3 id="rule-details-in-blocked-ips">Rule Details in Blocked IPs (Premium)</h3>
 
@@ -208,8 +211,6 @@
 <p>
     This enhancement allows administrators to easily identify which rules are triggering blocks and understand the reasons behind each IP being blocked. It provides greater transparency and aids in fine-tuning security settings.
 </p>
-
-<img width="1243" alt="Blocked IPs with Rule Details Screenshot" src="https://github.com/itcssec/Wordfence2Cloudflare/wiki/images/blocked-ips-rule-details.png">
 
 <h2 id="advanced-settings">Advanced Settings</h2>
 

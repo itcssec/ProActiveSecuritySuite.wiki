@@ -221,6 +221,7 @@
 </p>
 
 <img width="1240" alt="390848297-7c3c405b-7a5f-4e86-ad35-f0128c288fcf" src="https://github.com/user-attachments/assets/52dcb275-3d70-4ff8-ab8a-3483dc581b94">
+<img width="1223" alt="Screenshot 2024-12-07 at 16 00 16" src="https://github.com/user-attachments/assets/4b3e4843-9e56-4249-adc0-cee8c0464aa1">
 
 <h3 id="rule-details-in-blocked-ips">Rule Details in Blocked IPs (Premium)</h3>
 
